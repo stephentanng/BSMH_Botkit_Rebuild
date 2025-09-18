@@ -1,0 +1,162 @@
+{
+    "server": {
+        "port": 8004
+    },
+    "app": {
+        "apiPrefix": "/botkit",
+        "url": "https://bsmh-botkit.kore.ai" 
+        
+    },
+   "credentials": {
+    "st-94d82f8b-fdeb-563c-9fb5-7c806b30a921": {
+      "apikey": "nL9B2qKLLJYLJay2kZcRUtCTNBjyCh7OBlAEV87BEeU=",
+      "appId": "cs-8d88a3da-a203-599a-9166-80fad423299e"
+    },
+    "st-7ad68d43-1707-51c0-b0f5-953430f3fc7a": {
+      "apikey": "OjHR/esTT+gkpHMyBzJTtieHdgBO+sE8r46ilu+XjBk=",
+      "appId": "cs-12996b3e-af38-5074-a8b2-123fc5d05657"
+    },
+    "st-0264528c-c1fc-556e-9b2e-7c7272884ed8": {
+      "apikey": "S9Q7B/xzcL3LYKn9BcNevVMw1gorpSCZpGSZoaV1Hrw=",
+      "appId": "cs-52d53f55-abf3-5213-bab8-23c79926a9c8"
+    }
+},
+    "bservicenow": {
+        "host": "https://dev116956.service-now.com",
+        "userId": "korebot",
+        "authorization": "Basic a29yZWJvdDprb3JlMTIz",
+        "queueId": "7d61dd621b113010f6bf0f26624bcb55",
+        "welcomeMessages": [
+            "Thank you for contacting support. Someone will be with you shortly to assist you"
+        ]
+    },
+    "servicenow": {
+        "host": "https://bsmhealthdev.service-now.com",
+        "host2": "https://bsmhplaygroundpov.service-now.com",
+        "userId": "KoreAI-BOT-ServiceNo",
+        "authorization": "Basic S29yZUFJLUJPVC1TZXJ2aWNlTm86bXExWUh3aUgwNEV6bUhtbVJPMzU=",
+        "queueId": "fde232209f22120047a2d126c42e70ab",
+        "staticToken": "?Mn/f0OigFNMvngb7jqy?cpPsQEbX8DqOXZMxI/kYhgLuy!RtrNjHmvhhV5MxX?yN-i/0s!zJlWUXPgN360xZ0hxqSS2feln9=XjXaHiSLU/-i=n4eze9!-Mrn30FNbL",
+        "agentAvailabilityCode": "jhshjfsjdvfh | ",
+        "welcomeMessages": [
+            "Thank you. The next available agent will join the chat soon."
+        ],
+        "customMessages": {
+            "chatCreationFailure": "I am sorry! I am unable to initiate chat with the Agent at this moment. Please try again by reloading the page",
+            "sendMessageFailure": "I am sorry! I am unable to send message to the Agent at this moment. Please try again after some time",
+            "endChatMessage": "Ok, the conversation with the Agent has been stopped. You can continue chatting with the bot."
+          }
+    },
+    "redis": {
+        "options": {
+            "host": "localhost",
+            "port": 6379
+        },
+        "available": true
+    },
+    "examples": {
+        "mockServicesHost": "http://localhost:8004"
+    },
+    "liveagentlicense": "8947569",
+    "supportsMessageAck": true,
+    "languages": [
+        "en"
+    ],
+    "logger": {
+        "path": "./data/www/logs/bsmh/info",
+        "pathforErrorLogs": "./data/www/logs/bsmh/errors"
+    },
+    "startoverConfig": {
+        "words": [
+            "start over",
+            "startover",
+            "discard all",
+            "startoverwarncreateincident"
+        ],
+        "WarnCreateIncident": "StartOverWarnCreateIncident",
+        "message": {
+                "type": "template",
+                "payload": {
+                    "template_type": "button",
+                    "text": "Hi! I'm Faith, your virtual assistant at Bon Secours Mercy Health. I can help with the following items, or you can use the chat box to ask me about something else.",
+                    "subText": "Button Template Description",
+                    "buttons": [
+                        {
+                            "type": "postback",
+                            "title": "Find Answers",
+                            "payload": "Search Knowledge"
+                        },
+                        {
+                            "type": "postback",
+                            "title": "Something is Broken",
+                            "payload": "Create incident"
+                        },
+                        {
+                            "type": "postback",
+                            "title": "Create HR Request",
+                            "payload": "Create request"
+                        },
+                        {
+                            "type": "postback",
+                            "title": "Show open requests or incidents",
+                            "payload": "Show open tickets"
+                        },
+                        {
+                            "type": "postback",
+                            "title": "My Current Benefits",
+                            "payload": "View Benefits"
+                        },
+                        {
+                            "type": "postback",
+                            "title": "My Time Off",
+                            "payload": "View Time Off Balance"
+                        }
+                    ]
+                }
+        },
+        "rsfh_message": {
+            "type": "template",
+            "payload": {
+                "template_type": "button",
+                "text": "Hi! I'm Faith, your virtual assistant. I can help with the following items, or you can use the chat box to ask me about something else.",
+                "subText": "Button Template Description",
+                "buttons": [
+                    {
+                        "type": "postback",
+                        "title": "Find Answers",
+                        "payload": "Search Knowledge"
+                    },
+                    {
+                        "type": "postback",
+                        "title": "Create HR Request",
+                        "payload": "Create request"
+                    },
+                    {
+                        "type": "postback",
+                        "title": "Show Open Requests",
+                        "payload": "Show open tickets"
+                    },
+                    {
+                        "type": "postback",
+                        "title": "My Current Benefits",
+                        "payload": "View Benefits"
+                    },
+                    {
+                        "type": "postback",
+                        "title": "My Time Off",
+                        "payload": "View Time Off Balance"
+                    }
+                ]
+            }
+    }
+    },
+    "environment": "prod",
+    "childBotNameIT": "IT_AssistSolutionXO11",
+    "childBotNameHR": "XO11_HRAssist",
+    "IVR": {
+        "IAM_path": "https://iam.health-partners.org/iamapi_dev",
+        "IAM_username": "faith",
+        "IAM_password": "password",
+        "twilioPhoneNumber": "90514"
+    }
+}

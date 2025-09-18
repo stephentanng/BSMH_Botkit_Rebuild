@@ -1,0 +1,45 @@
+{
+  "name": "BotKit",
+  "version": "1.0.0",
+  "description": "## Introduction",
+  "main": "BookACab.js",
+  "dependencies": {
+    "bluebird": "^3.4.6",
+    "body-parser": "^1.19.0",
+    "debug": "^2.6.9",
+    "express": "^4.17.1",
+    "fetch": "^1.1.0",
+    "jsonwebtoken": "^8.5.1",
+    "jwt-simple": "^0.5.6",
+    "lodash": "^4.17.21",
+    "log4js": "^6.3.0",
+    "moment": "^2.29.3",
+    "moment-timezone": "^0.5.34",
+    "morgan": "^1.10.0",
+    "pls": "^0.1.3",
+    "psl": "^1.9.0",
+    "redis": "^3.1.2",
+    "request": "^2.88.2",
+    "request-promise": "^4.2.6",
+    "tough-cookie": "^4.0.0",
+    "twilio": "^3.83.2",
+    "url-template": "^2.0.8"
+  },
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Koredotcom/BotKit.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Koredotcom/BotKit/issues"
+  },
+  "homepage": "https://github.com/Koredotcom/BotKit",
+  "devDependencies": {
+    "jest": "^28.1.3",
+    "ts-node": "^10.9.1"
+  }
+}
